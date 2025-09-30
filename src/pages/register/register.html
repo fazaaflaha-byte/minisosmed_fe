@@ -1,0 +1,73 @@
+<div class="md:hidden">
+  <h1 class="font-bold text-lg text-center mt-20">Register</h1>
+
+  <!-- Alert Error -->
+  <div *ngIf="errorMessage"
+    class="mx-auto mt-4 w-[300px] rounded-md bg-red-100 border border-red-300 text-red-700 px-4 py-2 text-sm">
+    {{ errorMessage }}
+  </div>
+
+  <form (ngSubmit)="tambahDataUser()">
+    <div class="flex flex-col items-center mt-5">
+
+      <!-- label Nama -->
+      <label for="Nama" class="relative">
+        <input [(ngModel)]="nama_user" name="nama_user" type="text" id="Nama" placeholder=""
+          class="peer mt-0.5 pl-3 h-[45px] w-[300px] rounded border-gray-300 shadow-sm sm:text-sm" required />
+        <span
+          class="absolute inset-y-3 start-3 -translate-y-4 bg-white px-0.5 text-sm font-medium text-gray-700 transition-transform peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-5">
+          Nama
+        </span>
+      </label>
+
+      <!-- label fakultas -->
+      <label for="Fakultas" class="relative mt-5">
+        <input [(ngModel)]="fakultas" name="fakultas" type="text" id="Fakultas" placeholder=""
+          class="peer mt-0.5 pl-3 h-[45px] w-[300px] rounded border-gray-300 shadow-sm sm:text-sm" required />
+        <span
+          class="absolute inset-y-3 start-3 -translate-y-4 bg-white px-0.5 text-sm font-medium text-gray-700 transition-transform peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-5">
+          Fakultas
+        </span>
+      </label>
+
+      <!-- label semester -->
+      <label for="Semester" class="relative mt-5">
+        <input [(ngModel)]="semester" name="semester" type="text" id="Semester" placeholder=""
+          class="peer mt-0.5 pl-3 h-[45px] w-[300px] rounded border-gray-300 shadow-sm sm:text-sm" required />
+        <span
+          class="absolute inset-y-3 start-3 -translate-y-4 bg-white px-0.5 text-sm font-medium text-gray-700 transition-transform peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-5">
+          Semester
+        </span>
+      </label>
+
+      <!-- label no telepon -->
+      <label for="Username Instagram" class="relative mt-5">
+        <input [(ngModel)]="instagram_id" name="no_wa" type="text" id="No Whatsapp" placeholder=""
+          class="peer mt-0.5 pl-3 h-[45px] w-[300px] rounded border-gray-300 shadow-sm sm:text-sm" required />
+        <span
+          class="absolute inset-y-3 start-3 -translate-y-4 bg-white px-0.5 text-sm font-medium text-gray-700 transition-transform peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-5">
+          Username Instagram
+        </span>
+      </label>
+
+      <!-- label password -->
+      <label for="Password" class="relative mt-5">
+        <input [(ngModel)]="password" name="password" type="text" id="Password" placeholder=""
+          class="peer mt-0.5 pl-3 h-[45px] w-[300px] rounded border-gray-300 shadow-sm sm:text-sm" required />
+        <span
+          class="absolute inset-y-3.5 start-3 -translate-y-4 bg-white px-0.5 text-sm font-medium text-gray-700 transition-transform peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-5">
+          Password
+        </span>
+      </label>
+
+      <button type="submit"
+        class="inline-block w-[300px] text-center rounded-sm bg-indigo-600 px-8 py-3 text-sm font-medium text-white transition active:scale-110 active:shadow-xl focus:ring-3 focus:outline-hidden mt-5">
+        Register
+      </button>
+
+      <p class="text-sm mt-4 mb-10">sudah punya akun?
+        <a routerLink="/login" class="text-indigo-600">Login</a>
+      </p>
+    </div>
+  </form>
+</div>

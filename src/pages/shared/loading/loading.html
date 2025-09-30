@@ -1,0 +1,6 @@
+<div *ngIf="loading$ | async" class="fixed inset-0 bg-black/40 flex items-center justify-center z-50">
+  <div class="w-[150px] h-[150px] flex flex-col bg-gray-800 rounded-xl items-center justify-center space-y-4">
+    <div class="spinner"></div>
+    <p class="text-white font-bold">Loading ...</p>
+  </div>
+</div>

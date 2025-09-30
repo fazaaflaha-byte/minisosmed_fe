@@ -1,0 +1,14 @@
+/* Custom animation untuk loading spinner */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Pastikan z-index loading screen tinggi */
+.z-50 {
+  z-index: 50;
+}

@@ -1,0 +1,13 @@
+<div id="comment-container" class="flex flex-col mb-10 h-96 overflow-y-auto">
+  <div *ngFor="let request of commentList" class="flex flex-row bg-white mr-4 ml-4 mt-2 shadow-sm rounded-lg px-3 py-2 items-start space-x-3">
+    <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 font-medium text-lg">
+      {{getInitial(request.name)}}
+    </div>
+
+    <div class="flex flex-col flex-1">
+      <span class="text-black font-semibold">{{maskName(request.name)}}</span>
+      <p class="text-sm text-black text-left">{{request.comment}}</p>
+    </div>
+  </div>
+</div>
+
